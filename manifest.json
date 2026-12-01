@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "0.2.54",
-  "url": "https://github.com/ricocorreia1/alarme-releases/releases/download/v0.2.54/app-release.apk",
-  "sha256": "f797c1480c94a175009dab4a5436ea0f38556779c49e355d1a1fb68a369ec5dc",
-  "notes": "Aviso de bateria fraca da central agora só notifica: sem sirene, sem vibração longa, em qualquer modo."
+  "versionCode": 113,
+  "versionName": "0.2.55",
+  "url": "https://github.com/ricocorreia1/alarme-releases/releases/download/v0.2.55/app-release.apk",
+  "sha256": "666d8226d29a78903111b16e4a4fe366aec18bf969e20fc92b13aff0f077cd75",
+  "notes": "Aviso de bateria fraca nunca toca a sirene fora do modo armado, e a notificação mostra o texto exato da central (com a zona)."
 }
