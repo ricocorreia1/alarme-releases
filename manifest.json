@@ -1,7 +1,7 @@
 {
-  "versionCode": 116,
-  "versionName": "0.2.58",
-  "url": "https://github.com/ricocorreia1/alarme-releases/releases/download/v0.2.58/app-release.apk",
-  "sha256": "42d66bb3c5729bcafaf30ce83f7e62bad80f774549471aa067bc353fb55d6f55",
-  "notes": "O app confere de hora em hora se há versão nova e avisa por notificação com o botão Atualizar, mesmo com o app fechado."
+  "versionCode": 117,
+  "versionName": "0.2.59",
+  "url": "https://github.com/ricocorreia1/alarme-releases/releases/download/v0.2.59/app-release.apk",
+  "sha256": "b9aab7580d2160668c5e4cd3bae83a8bc2805af77e49d183c0a5ebb7a0b06707",
+  "notes": "Tocar em um modo que já está ativo (ex.: Desarmar já desarmado) reenvia o comando, mas não notifica nem registra mudança."
 }
